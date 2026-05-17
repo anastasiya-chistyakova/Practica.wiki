@@ -42,5 +42,5 @@
 * •	Корректно функционировать на устройствах с Android версии 7.0 и выше.
 
 [Прецедент.docx](https://github.com/user-attachments/files/27901406/default.docx)
-
+# Диаграмма вариантов использования
 <img width="1175" height="1022" alt="Диаграмма вар использования практика ЛЕТО" src="https://github.com/user-attachments/assets/8fa7c72d-63fd-4e60-806e-6d0180854acc" />
