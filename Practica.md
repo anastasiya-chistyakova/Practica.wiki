@@ -44,3 +44,16 @@
 [Прецедент.docx](https://github.com/user-attachments/files/27901406/default.docx)
 # Диаграмма вариантов использования
 <img width="1175" height="1022" alt="Диаграмма вар использования практика ЛЕТО" src="https://github.com/user-attachments/assets/8fa7c72d-63fd-4e60-806e-6d0180854acc" />
+
+# Инфологическая модель
+<img width="1522" height="991" alt="ИНФОЛОГИЧЕСКАЯ МОДЕЛЬ ПРАКТИКА ЛЕТО" src="https://github.com/user-attachments/assets/3d6921c8-77b2-49b8-9047-13432879d1d5" />
+
+# ER-диаграмма
+<img width="981" height="561" alt="Диаграмма ER ПРАКТИКА ЛЕТО" src="https://github.com/user-attachments/assets/6d89f22c-6a9a-4953-9363-57f68dbb6208" />
+
+# Диаграмма классов
+<img width="1192" height="522" alt="Диаграмма классов 2" src="https://github.com/user-attachments/assets/eead18b4-784c-43b6-9124-f2d0bc077382" />
+
+# Диаграмма последовательности действий
+<img width="831" height="1111" alt="Диаграмма последовательности" src="https://github.com/user-attachments/assets/553cbf49-cf16-4117-8c62-dddd79bca76e" />
+
