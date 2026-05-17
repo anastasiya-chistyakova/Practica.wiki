@@ -59,5 +59,12 @@
 
 # Тестирование
 ## Модульное тестирование
+### Таблица 1 – Тест-кейсы для модульного тестирования окна «Авторизация»
 <img width="501" height="743" alt="image" src="https://github.com/user-attachments/assets/da0f31f4-a6de-4f25-803e-9a0fee1f68d2" />
+### Таблица 2 – Тест-кейсы для модульного тестирования окна «Регистрация»
+<img width="505" height="703" alt="image" src="https://github.com/user-attachments/assets/dedd5b8e-8e1a-4558-b9df-9ebabab2152d" />
+
+## Интеграционное тестирование
+<img width="974" height="906" alt="image" src="https://github.com/user-attachments/assets/c2ae4fb2-9030-40e5-8243-a83241029507" />
+
 
