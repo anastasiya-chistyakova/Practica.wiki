@@ -82,3 +82,8 @@
 -	Т7: 1–2–5–10–5–11–5–12
 -	Т8: 1–2–3–12
 -	Т9: 1–2–3–2–12
+
+### Таблица – Тест-кейсы для интеграционного тестирования
+
+<img width="510" height="682" alt="image" src="https://github.com/user-attachments/assets/a2f062c9-87d7-4ad4-9e39-60764347d17f" />
+<img width="511" height="369" alt="image" src="https://github.com/user-attachments/assets/80c46445-8780-4f61-86ef-3235588eba71" />
