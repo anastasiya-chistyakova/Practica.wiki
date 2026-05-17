@@ -57,3 +57,7 @@
 # Диаграмма последовательности действий
 <img width="831" height="1111" alt="Диаграмма последовательности" src="https://github.com/user-attachments/assets/553cbf49-cf16-4117-8c62-dddd79bca76e" />
 
+# Тестирование
+## Модульное тестирование
+<img width="501" height="743" alt="image" src="https://github.com/user-attachments/assets/da0f31f4-a6de-4f25-803e-9a0fee1f68d2" />
+
