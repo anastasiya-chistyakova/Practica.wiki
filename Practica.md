@@ -50,7 +50,8 @@
 
 
 # ER-диаграмма
-<img width="1132" height="601" alt="Диаграмма ER ПРАКТИКА ЛЕТО" src="https://github.com/user-attachments/assets/aae78317-843e-42e2-aa32-c32fa629bf51" />
+<img width="1131" height="601" alt="Диаграмма ER ПРАКТИКА ЛЕТО" src="https://github.com/user-attachments/assets/02ce33ad-60d1-4ad8-a990-2c96ba182dd9" />
+
 
 
 # Диаграмма классов
