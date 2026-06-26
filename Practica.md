@@ -58,7 +58,8 @@
 
 
 # Диаграмма последовательности действий
-<img width="932" height="1131" alt="Диаграмма последовательности" src="https://github.com/user-attachments/assets/9f26a55e-6f75-4196-a307-612664f72865" />
+<img width="932" height="1131" alt="Диаграмма последовательности" src="https://github.com/user-attachments/assets/d6e577e9-6f7c-4931-8fa7-4e184c11a4a5" />
+
 
 # Диаграмма компонентов
 <img width="1951" height="1241" alt="Диаграмма компонентов" src="https://github.com/user-attachments/assets/e9a8074b-12fa-4afb-bd25-9d6d8e1f4585" />
