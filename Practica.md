@@ -77,7 +77,8 @@
 <img width="505" height="703" alt="image" src="https://github.com/user-attachments/assets/dedd5b8e-8e1a-4558-b9df-9ebabab2152d" />
 
 ## Интеграционное тестирование
-<img width="974" height="906" alt="image" src="https://github.com/user-attachments/assets/c2ae4fb2-9030-40e5-8243-a83241029507" />
+<img width="1068" height="1191" alt="интеграционное тестирование" src="https://github.com/user-attachments/assets/5eb0dfe7-b5df-4dc9-823a-059574853c0e" />
+
 
 
 ### Тестовые пути
