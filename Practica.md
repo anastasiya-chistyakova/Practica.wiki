@@ -43,19 +43,26 @@
 
 [Прецедент.docx](https://github.com/user-attachments/files/27901406/default.docx)
 # Диаграмма вариантов использования
-<img width="1175" height="1022" alt="Диаграмма вар использования практика ЛЕТО" src="https://github.com/user-attachments/assets/8fa7c72d-63fd-4e60-806e-6d0180854acc" />
+<img width="1231" height="1021" alt="Диаграмма вар использования практика ЛЕТО" src="https://github.com/user-attachments/assets/717fd4b9-80ad-440b-b3e1-7912115b5210" />
 
 # Инфологическая модель
-<img width="1522" height="991" alt="ИНФОЛОГИЧЕСКАЯ МОДЕЛЬ ПРАКТИКА ЛЕТО" src="https://github.com/user-attachments/assets/3d6921c8-77b2-49b8-9047-13432879d1d5" />
+<img width="1591" height="1021" alt="ИНФОЛОГИЧЕСКАЯ МОДЕЛЬ ПРАКТИКА ЛЕТО" src="https://github.com/user-attachments/assets/ff1c373e-93e8-4a9e-aca6-765f8585af49" />
+
 
 # ER-диаграмма
-<img width="981" height="561" alt="Диаграмма ER ПРАКТИКА ЛЕТО" src="https://github.com/user-attachments/assets/6d89f22c-6a9a-4953-9363-57f68dbb6208" />
+![Uploading Диаграмма ER ПРАКТИКА ЛЕТО.png…]()
+
 
 # Диаграмма классов
-<img width="1192" height="522" alt="Диаграмма классов 2" src="https://github.com/user-attachments/assets/eead18b4-784c-43b6-9124-f2d0bc077382" />
+<img width="1121" height="592" alt="Диаграмма классов 2" src="https://github.com/user-attachments/assets/0fd5e0a9-3933-4e2b-9b74-e22c3c766b0a" />
+
 
 # Диаграмма последовательности действий
-<img width="831" height="1111" alt="Диаграмма последовательности" src="https://github.com/user-attachments/assets/553cbf49-cf16-4117-8c62-dddd79bca76e" />
+<img width="932" height="1131" alt="Диаграмма последовательности" src="https://github.com/user-attachments/assets/9f26a55e-6f75-4196-a307-612664f72865" />
+
+# Диаграмма компонентов
+<img width="1951" height="1241" alt="Диаграмма компонентов" src="https://github.com/user-attachments/assets/e9a8074b-12fa-4afb-bd25-9d6d8e1f4585" />
+
 
 # Тестирование
 ## Модульное тестирование
