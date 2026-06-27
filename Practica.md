@@ -119,7 +119,8 @@
 # Окна
 ## Окно регистрации и авторизации
 
-<img width="429" height="945" alt="image" src="https://github.com/user-attachments/assets/0e1c8105-4461-4f47-b5af-fc74c1873bac" />
+<img width="429" height="945" alt="xzK6CCGi_Hu5YqzHhlBlCXX5yQA_vjOS1L4bEuAJmZa1motcb-L69IiQubKXY-cj9aBl7hqMPaRzd_SyQmFAVWPj" src="https://github.com/user-attachments/assets/47fba920-68c3-4fb9-bb57-302052c8aa3f" />
+
 
 <img width="429" height="945" alt="escOPdEyE2g7TsoYBN2dwfkKHBTkZJLCVlW61ri2fYFnotEt8wilL36gYIwmaJUGWOx04zPZUEet3EteSE7GF3bj" src="https://github.com/user-attachments/assets/302e0d73-f537-4d9c-b6b1-9d21b0caccbf" />
 
@@ -148,5 +149,7 @@
 ## Окно профиль (Клиент)
 
 <img width="429" height="945" alt="5kXogf-sJozlpG8O4Id4-dWFIco9w0oAQwtEoWbfIrXk6wTEHdjpteBfhPRizz1zl7evlbeCm1oGuIjxj7bsiVkn" src="https://github.com/user-attachments/assets/ae6168a6-ad6f-4a49-83ff-c324b99c784f" />
+
+# Руководство пользователя
 
 
