@@ -81,8 +81,8 @@
 
 
 # Диаграмма компонентов
-<img width="8977" height="1021" alt="Диаграмма компонентов" src="https://github.com/user-attachments/assets/2dea657a-6238-4332-a8bd-7317a8791749" />
 
+<img width="1392" height="962" alt="Снимок экрана 2026-06-27 113937" src="https://github.com/user-attachments/assets/871097f2-f85c-4c03-87be-92a9cd63468b" />
 
 # Тестирование
 ## Модульное тестирование
