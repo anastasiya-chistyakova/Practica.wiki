@@ -155,15 +155,29 @@
 Для скачивания приложения необходимо перейти по ссылке (https://disk.yandex.ru/d/FGpV40uNzNQd2A), откуда можно скачать программу, нажав на apk файл.
 После скачивания нужно выбрать с помощью чего установить приложение (к примеру стандартный установщик Android).(рисунок 1), (рисунок 2).
 
-<img width="429" height="945" alt="X_qjeecm6HAKZp_aLxDN0d2J8YXk2fJX3zrSCPKfCLgIA41V2Z79aEz7qVo-ty-5L8urrqrxce8DlMR3GrhBAweg" src="https://github.com/user-attachments/assets/4b0c4961-91d2-4e11-b641-26f5802a591c" />
-
 <img width="429" height="945" alt="nM3z378-5LQJ82vJ67ps4Pg1nFSI30-q91OwsCeaGJTUjegeVeBGzUnZqJz8ueKWtm7XX1SyKnC2pvP5d-vrm9v6" src="https://github.com/user-attachments/assets/23f2a2a9-030d-4b6a-9699-6f2488374cca" />
 
+<img width="429" height="945" alt="3py2-IqeGw0GdrUrasS17qm9O0EBVxaG3e09BCzWKerXB9vSTF9gRuezbmFtxwKHNZxRfBdBUidW7mQzTgoNxfaa" src="https://github.com/user-attachments/assets/7e051c26-5b2a-46fa-be03-74728c6b1b00" />
 
+После появится сообщение о том что приложение установлено (рисунок 3).
 
+<img width="429" height="945" alt="IonvxJC1MvmMjbQ4aIuspGwbmXnd4uofxaUIYcy7q1LoCFuphXNw7F73YuPLWZosiJYrw40JEROXg-2iiM-VfcjV" src="https://github.com/user-attachments/assets/23cac0f7-e6f7-4660-a40f-b2cb036b1556" />
 
+После можно выбрать «Готово» или открыть программу сразу. Перед нами открывается приложение и главное окно входа для администратора и клиента (рисунок 4). 
 
+<img width="429" height="945" alt="escOPdEyE2g7TsoYBN2dwfkKHBTkZJLCVlW61ri2fYFnotEt8wilL36gYIwmaJUGWOx04zPZUEet3EteSE7GF3bj" src="https://github.com/user-attachments/assets/1638a3ce-da31-4d5f-b037-46a64c5ddc6a" />
 
+Окно регистрации предназначено для создания новой учетной записи пользователя в мобильном приложении. После успешной регистрации пользователь получает доступ к функционалу приложения (рисунок 5).
+
+<img width="429" height="945" alt="xzK6CCGi_Hu5YqzHhlBlCXX5yQA_vjOS1L4bEuAJmZa1motcb-L69IiQubKXY-cj9aBl7hqMPaRzd_SyQmFAVWPj" src="https://github.com/user-attachments/assets/f953483e-9155-4ca3-a002-3a20b267355e" />
+
+Главное окно приложения клиента состоит из набора кнопок навигации, расположенных на основном экране. Пользователю доступны разделы «Тренировки», «Профиль» и «История». Кнопка «Тренировки» открывает список доступных тренировок с возможностью записи на занятие. Кнопка «Профиль» позволяет просматривать информацию о пользователе и абонементе. Кнопка «История» отображает список посещённых и запланированных тренировок. (рисунок 6)
+
+<img width="429" height="945" alt="5kXogf-sJozlpG8O4Id4-dWFIco9w0oAQwtEoWbfIrXk6wTEHdjpteBfhPRizz1zl7evlbeCm1oGuIjxj7bsiVkn" src="https://github.com/user-attachments/assets/510ba97a-3c8c-45bd-b69e-68660b0ce86b" />
+
+Главное окно администратора состоит из набора кнопок управления, расположенных на основном экране приложения. Администратору доступны разделы «Тренировки», «Клиенты» и «Статистика». Кнопка «Тренировки» открывает экран управления тренировками, где можно добавлять, редактировать и удалять занятия. Кнопка «Клиенты» позволяет просматривать список зарегистрированных пользователей. Кнопка «Статистика» отображает информацию о количестве клиентов, тренировок и записей. Данное окно обеспечивает быстрый доступ к основным функциям управления спортивным клубом. (рисунок 7)
+
+<img width="429" height="945" alt="hRunV67UhdFOMLSZgJZ0FX3Fa8Nj_HrzlHNRnYl5mGPitToH2y4-TbjOcx8sr19dqc9yIjdRzSbSU8lFbGRMY1mH" src="https://github.com/user-attachments/assets/15d3bd5f-49c4-499b-9a49-bcf7a2299717" />
 
 # Заключение
 
