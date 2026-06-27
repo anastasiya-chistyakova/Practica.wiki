@@ -81,7 +81,7 @@
 
 
 # Диаграмма компонентов
-<img width="1300" height="1021" alt="Диаграмма компонентов" src="https://github.com/user-attachments/assets/2dea657a-6238-4332-a8bd-7317a8791749" />
+<img width="2000" height="1021" alt="Диаграмма компонентов" src="https://github.com/user-attachments/assets/2dea657a-6238-4332-a8bd-7317a8791749" />
 
 
 # Тестирование
