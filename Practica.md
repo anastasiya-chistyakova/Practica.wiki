@@ -115,3 +115,9 @@
 
 <img width="510" height="682" alt="image" src="https://github.com/user-attachments/assets/a2f062c9-87d7-4ad4-9e39-60764347d17f" />
 <img width="511" height="369" alt="image" src="https://github.com/user-attachments/assets/80c46445-8780-4f61-86ef-3235588eba71" />
+
+# Окна
+## Окно регистрации и авторизации
+
+<img width="429" height="945" alt="image" src="https://github.com/user-attachments/assets/0e1c8105-4461-4f47-b5af-fc74c1873bac" />
+
