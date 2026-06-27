@@ -121,4 +121,4 @@
 
 <img width="429" height="945" alt="image" src="https://github.com/user-attachments/assets/0e1c8105-4461-4f47-b5af-fc74c1873bac" />
 
-<img width="1080" height="2340" alt="escOPdEyE2g7TsoYBN2dwfkKHBTkZJLCVlW61ri2fYFnotEt8wilL36gYIwmaJUGWOx04zPZUEet3EteSE7GF3bj" src="https://github.com/user-attachments/assets/302e0d73-f537-4d9c-b6b1-9d21b0caccbf" />
+<img width="429" height="945" alt="escOPdEyE2g7TsoYBN2dwfkKHBTkZJLCVlW61ri2fYFnotEt8wilL36gYIwmaJUGWOx04zPZUEet3EteSE7GF3bj" src="https://github.com/user-attachments/assets/302e0d73-f537-4d9c-b6b1-9d21b0caccbf" />
