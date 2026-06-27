@@ -152,7 +152,7 @@
 
 # Руководство пользователя
 
-### Для скачивания приложения необходимо перейти по ссылке (https://disk.yandex.ru/d/FGpV40uNzNQd2A), откуда можно скачать программу, нажав на apk файл.
+Для скачивания приложения необходимо перейти по ссылке (https://disk.yandex.ru/d/FGpV40uNzNQd2A), откуда можно скачать программу, нажав на apk файл.
 После скачивания нужно выбрать с помощью чего установить приложение (к примеру стандартный установщик Android).(рисунок 1), (рисунок 2).
 
 <img width="429" height="945" alt="nM3z378-5LQJ82vJ67ps4Pg1nFSI30-q91OwsCeaGJTUjegeVeBGzUnZqJz8ueKWtm7XX1SyKnC2pvP5d-vrm9v6" src="https://github.com/user-attachments/assets/23f2a2a9-030d-4b6a-9699-6f2488374cca" />
