@@ -3,6 +3,8 @@
 
 [Техническое задание.docx](https://github.com/user-attachments/files/27901358/default.docx)
 
+[Спецификации.docx](https://github.com/user-attachments/files/29405396/default.docx)
+
 Функциональные требования
 Система должна обеспечивать:
 
