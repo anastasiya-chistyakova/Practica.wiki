@@ -64,7 +64,7 @@
 <img width="1231" height="1021" alt="Диаграмма вар использования практика ЛЕТО" src="https://github.com/user-attachments/assets/717fd4b9-80ad-440b-b3e1-7912115b5210" />
 
 # Инфологическая модель
-<img width="1591" height="1021" alt="ИНФОЛОГИЧЕСКАЯ МОДЕЛЬ ПРАКТИКА ЛЕТО" src="https://github.com/user-attachments/assets/ff1c373e-93e8-4a9e-aca6-765f8585af49" />
+<img width="1231" height="1021" alt="ИНФОЛОГИЧЕСКАЯ МОДЕЛЬ ПРАКТИКА ЛЕТО" src="https://github.com/user-attachments/assets/ff1c373e-93e8-4a9e-aca6-765f8585af49" />
 
 
 # ER-диаграмма
