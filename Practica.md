@@ -122,3 +122,19 @@
 <img width="429" height="945" alt="image" src="https://github.com/user-attachments/assets/0e1c8105-4461-4f47-b5af-fc74c1873bac" />
 
 <img width="429" height="945" alt="escOPdEyE2g7TsoYBN2dwfkKHBTkZJLCVlW61ri2fYFnotEt8wilL36gYIwmaJUGWOx04zPZUEet3EteSE7GF3bj" src="https://github.com/user-attachments/assets/302e0d73-f537-4d9c-b6b1-9d21b0caccbf" />
+
+## Окно сводка (Администратор)
+
+<img width="429" height="945" alt="hRunV67UhdFOMLSZgJZ0FX3Fa8Nj_HrzlHNRnYl5mGPitToH2y4-TbjOcx8sr19dqc9yIjdRzSbSU8lFbGRMY1mH" src="https://github.com/user-attachments/assets/5bf423a4-e20f-4f2d-9854-3119f205c460" />
+
+## Окно тренировки (Администратор)
+
+<img width="429" height="945" alt="rjdOI6EnYa58OBv3ah34Kzb20OpE46JM18jeA7mLbn8REsdO9_gBvyGnKzOfLvAZdBm1bsPTt9ylJpAcwr5AWVxR" src="https://github.com/user-attachments/assets/9f36725c-b041-4050-ac54-a673a70c3672" />
+
+## Окно клиенты (Администратор)
+
+<img width="429" height="945" alt="RPOcwZJMrePqqnFIgKKUqqwX3DeJXpfxu9FcVlRcXYtWxRlC-XIFLFAlTsiVzrXt8EZkSMaXp0jzBDOayykT234i" src="https://github.com/user-attachments/assets/3763c5a4-8ebf-4916-9e04-4f2b984b6553" />
+
+##  
+
+
